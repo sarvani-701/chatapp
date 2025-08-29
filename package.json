@@ -1,21 +1,16 @@
 {
   "name": "mern-expense-tracker",
   "version": "2.0.0",
-  "description": "A MERN stack based expense tracking application",
-  "author": "Shama Hoque",
+  "description": "expense tracking application built on MERN stack",
+  "author": "Trisha Atluri",
   "license": "MIT",
   "keywords": [
-    "react",
-    "express",
     "mongodb",
+    "express",
+    "react",
     "node",
     "mern"
   ],
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/shamahoque/mern-skeleton.git"
-  },
-  "homepage": "https://github.com/shamahoque/mern-skeleton",
   "main": "./dist/server.generated.js",
   "scripts": {
     "development": "nodemon",
